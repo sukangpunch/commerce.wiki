@@ -10,3 +10,4 @@
 - [쿠폰(Coupon) 요구사항](https://github.com/sukangpunch/commerce/wiki/%EC%BF%A0%ED%8F%B0-(Coupon)-%EB%8F%84%EB%A9%94%EC%9D%B8)
 - [Q&A(Question/Answer) 요구사항](https://github.com/sukangpunch/commerce/wiki/Q&A-(Question-Answer)-%EB%8F%84%EB%A9%94%EC%9D%B8)
 - [찜(Coupon) 요구사항](https://github.com/sukangpunch/commerce/wiki/%EC%B0%9C-(Favorite)-%EB%8F%84%EB%A9%94%EC%9D%B8)
+- [정산(Settlement) 요구사항](https://github.com/sukangpunch/commerce/wiki/%EC%A0%95%EC%82%B0-(Settlement)-%EB%8F%84%EB%A9%94%EC%9D%B8)
